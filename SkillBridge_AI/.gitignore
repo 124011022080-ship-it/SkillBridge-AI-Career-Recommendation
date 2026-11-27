@@ -1,0 +1,1 @@
+.venv/\n__pycache__/\n*.py[cod]\n.env\nskillbridge/data/results.json\n.streamlit/secrets.toml\n

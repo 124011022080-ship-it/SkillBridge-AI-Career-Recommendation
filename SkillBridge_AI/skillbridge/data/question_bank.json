@@ -1,0 +1,352 @@
+[
+  {
+    "id": "py01",
+    "topic": "Python",
+    "difficulty": "Easy",
+    "question": "Which keyword is used to define a function in Python?",
+    "options": [
+      "func",
+      "def",
+      "function",
+      "lambda"
+    ],
+    "answer": "def",
+    "explanation": "The def keyword starts a named function definition."
+  },
+  {
+    "id": "py02",
+    "topic": "Python",
+    "difficulty": "Easy",
+    "question": "What is the result of 3 ** 2 in Python?",
+    "options": [
+      "6",
+      "9",
+      "8",
+      "5"
+    ],
+    "answer": "9",
+    "explanation": "The ** operator performs exponentiation: 3 \u00d7 3 = 9."
+  },
+  {
+    "id": "py03",
+    "topic": "Python",
+    "difficulty": "Medium",
+    "question": "Which collection keeps insertion order and allows duplicate values?",
+    "options": [
+      "set",
+      "tuple only",
+      "list",
+      "dictionary keys"
+    ],
+    "answer": "list",
+    "explanation": "A list is ordered and can contain duplicate values."
+  },
+  {
+    "id": "py04",
+    "topic": "Python",
+    "difficulty": "Medium",
+    "question": "What does len('skill') return?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "Error"
+    ],
+    "answer": "5",
+    "explanation": "The string contains five characters."
+  },
+  {
+    "id": "py05",
+    "topic": "Python",
+    "difficulty": "Hard",
+    "question": "What is printed by: x = [1, 2]; y = x; y.append(3); print(x)?",
+    "options": [
+      "[1, 2]",
+      "[1, 2, 3]",
+      "[3]",
+      "Error"
+    ],
+    "answer": "[1, 2, 3]",
+    "explanation": "y and x refer to the same list object, so the mutation is visible through x."
+  },
+  {
+    "id": "sql01",
+    "topic": "SQL",
+    "difficulty": "Easy",
+    "question": "Which SQL clause filters rows before grouping?",
+    "options": [
+      "ORDER BY",
+      "WHERE",
+      "HAVING",
+      "LIMIT"
+    ],
+    "answer": "WHERE",
+    "explanation": "WHERE filters individual rows before GROUP BY."
+  },
+  {
+    "id": "sql02",
+    "topic": "SQL",
+    "difficulty": "Easy",
+    "question": "Which statement retrieves all columns from a table named students?",
+    "options": [
+      "GET students",
+      "SELECT * FROM students;",
+      "FETCH ALL students;",
+      "SHOW COLUMNS students;"
+    ],
+    "answer": "SELECT * FROM students;",
+    "explanation": "SELECT * retrieves every column from the specified table."
+  },
+  {
+    "id": "sql03",
+    "topic": "SQL",
+    "difficulty": "Medium",
+    "question": "Which clause filters grouped aggregate results?",
+    "options": [
+      "WHERE",
+      "HAVING",
+      "FROM",
+      "DISTINCT"
+    ],
+    "answer": "HAVING",
+    "explanation": "HAVING applies conditions to groups, often using aggregate functions."
+  },
+  {
+    "id": "sql04",
+    "topic": "SQL",
+    "difficulty": "Medium",
+    "question": "What does INNER JOIN return?",
+    "options": [
+      "All rows from left table",
+      "Only matching rows from both tables",
+      "All rows from both tables regardless of match",
+      "Only unmatched rows"
+    ],
+    "answer": "Only matching rows from both tables",
+    "explanation": "An INNER JOIN returns rows where the join condition matches in both tables."
+  },
+  {
+    "id": "sql05",
+    "topic": "SQL",
+    "difficulty": "Hard",
+    "question": "Which expression counts distinct non-NULL customer_id values?",
+    "options": [
+      "COUNT(customer_id)",
+      "COUNT(*)",
+      "COUNT(DISTINCT customer_id)",
+      "SUM(DISTINCT customer_id)"
+    ],
+    "answer": "COUNT(DISTINCT customer_id)",
+    "explanation": "COUNT(DISTINCT column) counts unique non-NULL values."
+  },
+  {
+    "id": "web01",
+    "topic": "Web Development",
+    "difficulty": "Easy",
+    "question": "Which HTML element creates a hyperlink?",
+    "options": [
+      "<link>",
+      "<a>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>",
+    "explanation": "The anchor element uses href to specify the destination."
+  },
+  {
+    "id": "web02",
+    "topic": "Web Development",
+    "difficulty": "Easy",
+    "question": "Which CSS property changes text color?",
+    "options": [
+      "font-color",
+      "text-style",
+      "color",
+      "foreground"
+    ],
+    "answer": "color",
+    "explanation": "The CSS color property sets an element's text color."
+  },
+  {
+    "id": "web03",
+    "topic": "Web Development",
+    "difficulty": "Medium",
+    "question": "What does CSS Flexbox primarily help with?",
+    "options": [
+      "Database queries",
+      "One-dimensional layout",
+      "Image compression",
+      "Server routing"
+    ],
+    "answer": "One-dimensional layout",
+    "explanation": "Flexbox arranges items along a row or column."
+  },
+  {
+    "id": "web04",
+    "topic": "Web Development",
+    "difficulty": "Medium",
+    "question": "Which JavaScript declaration cannot be reassigned?",
+    "options": [
+      "var",
+      "let",
+      "const",
+      "function"
+    ],
+    "answer": "const",
+    "explanation": "A const binding cannot be reassigned, though objects it references may be mutable."
+  },
+  {
+    "id": "web05",
+    "topic": "Web Development",
+    "difficulty": "Hard",
+    "question": "In JavaScript, what does === check?",
+    "options": [
+      "Value only after coercion",
+      "Strict equality without type coercion",
+      "Assignment",
+      "Whether two variables have same names"
+    ],
+    "answer": "Strict equality without type coercion",
+    "explanation": "Strict equality compares values and types without coercing operands."
+  },
+  {
+    "id": "ds01",
+    "topic": "Data Structures",
+    "difficulty": "Easy",
+    "question": "Which data structure follows FIFO?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "answer": "Queue",
+    "explanation": "FIFO means first in, first out; queues remove the oldest item first."
+  },
+  {
+    "id": "ds02",
+    "topic": "Data Structures",
+    "difficulty": "Easy",
+    "question": "Which structure uses LIFO order?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Heap only",
+      "Linked list"
+    ],
+    "answer": "Stack",
+    "explanation": "A stack removes the most recently added item first."
+  },
+  {
+    "id": "ds03",
+    "topic": "Data Structures",
+    "difficulty": "Medium",
+    "question": "What is the average time complexity of searching a hash table?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(1)",
+      "O(n log n)"
+    ],
+    "answer": "O(1)",
+    "explanation": "Average-case lookup is constant time, assuming a good hash distribution."
+  },
+  {
+    "id": "ds04",
+    "topic": "Data Structures",
+    "difficulty": "Medium",
+    "question": "Which traversal visits left subtree, node, then right subtree in a binary tree?",
+    "options": [
+      "Preorder",
+      "Inorder",
+      "Postorder",
+      "Level order"
+    ],
+    "answer": "Inorder",
+    "explanation": "Inorder traversal order is left, root, right."
+  },
+  {
+    "id": "ds05",
+    "topic": "Data Structures",
+    "difficulty": "Hard",
+    "question": "What is the worst-case time complexity of quicksort?",
+    "options": [
+      "O(n)",
+      "O(n log n)",
+      "O(n\u00b2)",
+      "O(log n)"
+    ],
+    "answer": "O(n\u00b2)",
+    "explanation": "Highly unbalanced partitions can produce quadratic work."
+  },
+  {
+    "id": "ml01",
+    "topic": "Machine Learning",
+    "difficulty": "Easy",
+    "question": "In supervised learning, training data typically contains:",
+    "options": [
+      "Only inputs",
+      "Inputs and target labels",
+      "Only target labels",
+      "No examples"
+    ],
+    "answer": "Inputs and target labels",
+    "explanation": "Supervised models learn from examples paired with known targets."
+  },
+  {
+    "id": "ml02",
+    "topic": "Machine Learning",
+    "difficulty": "Easy",
+    "question": "Which task predicts a category such as spam or not spam?",
+    "options": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality reduction"
+    ],
+    "answer": "Classification",
+    "explanation": "Classification predicts discrete class labels."
+  },
+  {
+    "id": "ml03",
+    "topic": "Machine Learning",
+    "difficulty": "Medium",
+    "question": "Why keep a test set separate from training data?",
+    "options": [
+      "To increase training size",
+      "To estimate performance on unseen data",
+      "To remove all errors",
+      "To make labels unnecessary"
+    ],
+    "answer": "To estimate performance on unseen data",
+    "explanation": "A held-out test set provides an evaluation not directly used to fit the model."
+  },
+  {
+    "id": "ml04",
+    "topic": "Machine Learning",
+    "difficulty": "Medium",
+    "question": "Which metric is the fraction of predicted positives that are actually positive?",
+    "options": [
+      "Recall",
+      "Precision",
+      "Accuracy",
+      "Specificity"
+    ],
+    "answer": "Precision",
+    "explanation": "Precision = true positives / (true positives + false positives)."
+  },
+  {
+    "id": "ml05",
+    "topic": "Machine Learning",
+    "difficulty": "Hard",
+    "question": "A model performs very well on training data but poorly on unseen data. This is most likely:",
+    "options": [
+      "Underfitting",
+      "Overfitting",
+      "Normalization",
+      "Sampling"
+    ],
+    "answer": "Overfitting",
+    "explanation": "Overfitting occurs when a model learns training-specific patterns that do not generalize."
+  }
+]
